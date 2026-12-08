@@ -13,12 +13,6 @@ The program accepts two matrices of user-defined dimensions:
 
 The rows of Matrix A are distributed among multiple MPI processes. Each process calculates its assigned portion of the result, and the root process collects the partial results.
 
-## Features
-- Accepts any valid matrix dimensions.
-- Supports different numbers of MPI processes.
-- Distributes rows among processes.
-- Handles uneven row distribution.
-- Performs parallel matrix multiplication.
 
 ## Technologies Used
 - C Programming Language
@@ -37,21 +31,3 @@ mpicc matrix_multiplication.c -o matrix
 mpirun -np 4 ./matrix
 ```
 
-Change 4 to use a different number of processes.
-
-## Example
-Matrix A:
-1 2 3
-4 5 6
-
-Matrix B:
-7 8
-9 10
-11 12
-
-Result:
-58 64
-139 154
-
-## Conclusion
-The project demonstrates distributed matrix multiplication using MPI, including data distribution, parallel computation and result collection.
